@@ -14,5 +14,5 @@
   ],
   "showUnsupportedFiles": true,
   "newLinkFormat": "absolute",
-  "useMarkdownLinks": false
+  "useMarkdownLinks": true
 }
