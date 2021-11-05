@@ -11,7 +11,7 @@
           "type": "markdown",
           "state": {
             "file": "020 School/Fall 2021/F21 Reseaux locaux/F21 Resaux locaux class notes.md",
-            "mode": "preview"
+            "mode": "source"
           }
         }
       },
@@ -89,7 +89,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "020 School/Fall 2021/F21 Reseaux locaux/F21 Resaux locaux class notes.md",
+                "file": "020 School/Fall 2021/F21 serveur windows/What is a subnet mask.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -117,7 +117,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "020 School/Fall 2021/F21 Reseaux locaux/F21 Resaux locaux class notes.md"
+                "file": "020 School/Fall 2021/F21 serveur windows/What is a subnet mask.md"
               }
             }
           },
@@ -137,14 +137,14 @@
     "width": 177.5,
     "collapsed": true
   },
-  "active": "0d00e94682ca56e5",
+  "active": "af428967ed11e04a",
   "lastOpenFiles": [
+    "020 School/Fall 2021/F21 serveur windows/What is a subnet mask.md",
     "020 School/Fall 2021/F21 Reseaux locaux/F21 Resaux locaux class notes.md",
     "020 School/Fall 2021/F21 serveur windows/F21 Windows Serveur MOC.md",
     "020 School/Fall 2021/F21 serveur windows/F21 Windows Server Lab.md",
     "020 School/Fall 2021/F21 serveur windows/Intra.md",
     "Linux Tutorial.md",
-    "020 School/Fall 2021/F21 serveur windows/What is a subnet mask.md",
     "020 School/Fall 2021/F21 serveur windows/F21 Windows Serveur Notes.md",
     "020 School/Fall 2021/F21 Reseaux locaux/F21 Reseaux locaux labs.md",
     "020 School/Fall 2021/F21 Reseaux locaux/F21 Reseaux Locaux MOC.md",
