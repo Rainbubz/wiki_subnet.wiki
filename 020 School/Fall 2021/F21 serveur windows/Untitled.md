@@ -1,0 +1,1 @@
+ip route + reseau + mask + ip adress of next jump : command
