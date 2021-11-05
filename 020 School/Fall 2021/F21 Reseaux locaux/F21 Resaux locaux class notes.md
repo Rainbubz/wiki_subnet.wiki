@@ -43,7 +43,7 @@ week 2
 ### Documentation
 - [[ITN_Module_5_etudiant.e 1.pdf]]
 
-- ![Pasted image 20210926222639.png]
+- [[Pasted image 20210926222639.png]]
 
 ### Conversion between hexa, decimal, binary
 	
