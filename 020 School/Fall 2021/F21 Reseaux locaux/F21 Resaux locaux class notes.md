@@ -134,7 +134,7 @@ rewrite it:
 
 #### Exercises
 [Pasted image 20210926222738.png]
-![[Pasted image 20210926222804.png]]
+[[Pasted image 20210926222804.png]]
 
 
 ### Cables and ip address
